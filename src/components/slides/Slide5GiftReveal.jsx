@@ -123,6 +123,12 @@ export default function Slide5GiftReveal({ onRestart }) {
         </>
       ) : (
         <div className="gift-reveal" aria-live="polite">
+          <div className="cash-voucher-card" role="region" aria-label="บัตรของขวัญเงินสด 1,000 บาท">
+            <span className="cash-voucher-card__tag">OFFICIAL BIRTHDAY GIFT VOUCHER</span>
+            <p className="cash-voucher-card__amount">{giftReveal.amountDisplay}</p>
+            <p className="cash-voucher-card__words">{giftReveal.amountWords}</p>
+          </div>
+
           <div className="gift-photo-frame">
             <img
               src={giftReveal.image}
@@ -137,7 +143,7 @@ export default function Slide5GiftReveal({ onRestart }) {
           </p>
 
           <div className="luxury-meta-grid">
-            {details.map((item) => (
+            {(giftReveal.details || details).map((item) => (
               <div key={item.label} className="luxury-meta-item">
                 <span className="luxury-meta-item__label">{item.label}</span>
                 <span className="luxury-meta-item__value">{item.value}</span>
