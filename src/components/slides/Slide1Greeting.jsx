@@ -6,7 +6,8 @@ import { BIRTHDAY_CONFIG } from '../../config/birthdayData';
 const PASTEL_CONFETTI = ['#f472a1', '#ffb3d1', '#ffd6e7', '#f5c78e', '#ffffff'];
 
 export default function Slide1Greeting({ onNext }) {
-  const { eyebrow, image, imageAlt, heading, subtext, nextLabel } = BIRTHDAY_CONFIG.slide1;
+  const { eyebrow, image, imageAlt, objectPosition, heading, subtext, nextLabel } =
+    BIRTHDAY_CONFIG.slide1;
 
   useEffect(() => {
     const prefersReduced =
@@ -30,11 +31,12 @@ export default function Slide1Greeting({ onNext }) {
     <section className="glass-card" aria-labelledby="slide1-heading">
       <p className="slide-eyebrow">{eyebrow}</p>
 
-      <div className="hero-photo-frame">
+      <div className="hero-photo-frame hero-photo-frame--portrait">
         <img
           src={image}
           alt={imageAlt}
-          className="hero-photo"
+          className="hero-photo hero-photo--portrait"
+          style={objectPosition ? { objectPosition } : undefined}
           fetchPriority="high"
         />
       </div>

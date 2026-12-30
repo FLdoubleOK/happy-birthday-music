@@ -82,6 +82,7 @@ export default function Slide3SweetNotes({ onNext }) {
                     src={item.image}
                     alt={item.imageAlt}
                     className="timeline-card__media"
+                    style={item.objectPosition ? { objectPosition: item.objectPosition } : undefined}
                   />
                   <div className="timeline-card__meta">
                     <span className="timeline-card__chapter">{item.tag}</span>

@@ -44,6 +44,7 @@ export default function Slide4GalleryLetter({ onNext }) {
               src={photo.src}
               alt={photo.caption}
               className="gallery-tile__img"
+              style={photo.objectPosition ? { objectPosition: photo.objectPosition } : undefined}
             />
             <span className="gallery-tile__label">{photo.caption}</span>
           </button>

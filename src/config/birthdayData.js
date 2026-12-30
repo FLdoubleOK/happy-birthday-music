@@ -4,6 +4,9 @@ import bdayVinylImg from '../assets/images/bday-vinyl.jpg';
 import bdayMacaronsImg from '../assets/images/bday-macarons.jpg';
 import bdayBalloonsImg from '../assets/images/bday-balloons.jpg';
 import bdayGiftImg from '../assets/images/bday-gift.jpg';
+import musicPhoto1 from '../assets/images/music-photo-1.jpg';
+import musicPhoto2 from '../assets/images/music-photo-2.jpg';
+import musicPhoto3 from '../assets/images/music-photo-3.jpg';
 
 /**
  * Central configuration for "Happy Birthday to Music"
@@ -29,11 +32,12 @@ export const BIRTHDAY_CONFIG = {
     buttonLabel: 'Open Surprise',
   },
 
-  // Slide 1 - คำทักทายวันเกิด
+  // Slide 1 - คำทักทายวันเกิด (ใช้รูปยิ้มสดใสของมิวสิค)
   slide1: {
     eyebrow: 'HAPPY BIRTHDAY • TO OUR FAVORITE MELODY',
-    image: bdayCakeImg,
-    imageAlt: 'Pastel pink Korean ribbon birthday cake topped with fresh strawberries and pearls',
+    image: musicPhoto2,
+    imageAlt: 'Music smiling brightly with a cute snowman in front of a sparkling Christmas tree',
+    objectPosition: '50% 35%',
     heading: 'Happy Birthday, Music!!',
     subtext:
       'สุขสันต์วันเกิดนะมิวสิค ขอให้ปีนี้เป็นปีที่อ่อนโยน มีแต่รอยยิ้ม เสียงหัวเราะ และเรื่องราวน่ารักๆ เหมือนเสียงเพลงเพราะๆ ในทุกวันเลยนะ',
@@ -71,28 +75,31 @@ export const BIRTHDAY_CONFIG = {
         title: 'รอยยิ้มที่ทำให้ทุกวันสดใสขึ้น',
         description:
           'ไม่ว่าวันนั้นจะเหนื่อยแค่ไหน แค่ได้เห็นรอยยิ้มและเสียงหัวเราะของมิวสิค บรรยากาศรอบตัวก็อบอุ่นขึ้นทันทีเลย',
-        image: bdayVinylImg,
-        imageAlt: 'Pink tulips beside a vintage cream vinyl record player with warm fairy lights',
+        image: musicPhoto2,
+        imageAlt: 'Music smiling brightly with a snowman beside the Christmas tree',
+        objectPosition: '50% 34%',
       },
       {
         id: 'sweet-moments',
         tag: 'Note 02',
-        date: 'LITTLE JOYS',
-        title: 'ช่วงเวลาธรรมดาที่แสนพิเศษ',
+        date: 'CUTE & PLAYFUL',
+        title: 'ความน่ารักขี้เล่นที่เป็นเอกลักษณ์',
         description:
-          'ทุกมื้อขนมหวาน ทุกแก้วโปรด และทุกบทสนทนาเล็กๆ ที่ได้แชร์ด้วยกัน กลายเป็นความทรงจำที่น่ารักที่สุดเสมอ',
-        image: bdayMacaronsImg,
-        imageAlt: 'Pink rose macarons and iced berry latte with pastel satin bows on marble table',
+          'ทุกโมเมนต์ขี้เล่นและรอยยิ้มน่ารักๆ ของมิวสิคทำให้ทุกวันธรรมดากลายเป็นความทรงจำที่พิเศษที่สุดเสมอ',
+        image: musicPhoto1,
+        imageAlt: 'Music making a cute playful pose by the Christmas tree and saxophone Santa',
+        objectPosition: '50% 34%',
       },
       {
         id: 'new-chapter',
         tag: 'Note 03',
-        date: 'NEW CHAPTER',
+        date: 'SHINING BRIGHT',
         title: 'ก้าวสู่ปีใหม่ของชีวิตที่เปล่งประกาย',
         description:
-          'ขอให้ปีใหม่ของมิวสิคเต็มไปด้วยความภูมิใจ สุขภาพแข็งแรง มีคนใจดีรายล้อม และเติบโตอย่างมีความสุขในแบบของตัวเองนะ',
-        image: bdayBalloonsImg,
-        imageAlt: 'Pearlescent blush pink and champagne gold balloons by a sunlit window',
+          'ขอให้ปีใหม่ของมิวสิคเต็มไปด้วยความภูมิใจ สุขภาพแข็งแรง มีคนใจดีรายล้อม และเปล่งประกายอย่างมีความสุขในแบบของตัวเองนะ',
+        image: musicPhoto3,
+        imageAlt: 'Music smiling elegantly in a blush outfit beside a festive Christmas tree under chandeliers',
+        objectPosition: '45% 28%',
       },
     ],
     nextLabel: 'อ่านการ์ดอวยพร',
@@ -120,20 +127,20 @@ export const BIRTHDAY_CONFIG = {
     subNote:
       'ขอบคุณที่เกิดมาเป็นรอยยิ้มที่น่ารักของโลกใบนี้ ขอให้ทุกก้าวต่อจากนี้ของมิวสิคมีแต่ความสุขและความรักดีๆ โอบกอดไว้เสมอนะ',
     nextLabel: 'ไปรับของขวัญวันเกิด',
-    // แกลเลอรี่ 12 รูป — เปลี่ยนเป็นรูปของมิวสิคหรือรูปคู่ได้เลยครับ
+    // แกลเลอรี่ 12 รูป — ใส่รูปจริงทั้ง 3 รูปของมิวสิคไว้ด้านบนและสลับกับธีมวันเกิด
     galleryPhotos: [
-      { id: 1, src: bdayCakeImg, caption: 'Birthday Cake' },
-      { id: 2, src: bdayVinylImg, caption: 'Sweet Melody' },
-      { id: 3, src: bdayMacaronsImg, caption: 'Pink Treat' },
-      { id: 4, src: bdayBalloonsImg, caption: 'Golden Glow' },
-      { id: 5, src: bdayVinylImg, caption: 'Pink Tulips' },
-      { id: 6, src: bdayCakeImg, caption: 'Ribbon Wish' },
-      { id: 7, src: bdayBalloonsImg, caption: 'Floating Joy' },
-      { id: 8, src: bdayMacaronsImg, caption: 'Cafe Day' },
-      { id: 9, src: bdayGiftImg, caption: 'Candlelight' },
-      { id: 10, src: bdayCakeImg, caption: 'Strawberries' },
-      { id: 11, src: bdayVinylImg, caption: 'Cozy Vinyl' },
-      { id: 12, src: bdayBalloonsImg, caption: 'Happy Music Day' },
+      { id: 1, src: musicPhoto2, caption: 'Brightest Smile', objectPosition: '50% 32%' },
+      { id: 2, src: musicPhoto1, caption: 'Cute Pose ✨', objectPosition: '50% 34%' },
+      { id: 3, src: musicPhoto3, caption: 'So Elegant', objectPosition: '44% 25%' },
+      { id: 4, src: bdayCakeImg, caption: 'Birthday Cake', objectPosition: '50% 50%' },
+      { id: 5, src: bdayVinylImg, caption: 'Sweet Melody', objectPosition: '50% 50%' },
+      { id: 6, src: musicPhoto1, caption: 'Holiday Vibe', objectPosition: '50% 38%' },
+      { id: 7, src: bdayMacaronsImg, caption: 'Pink Treat', objectPosition: '50% 50%' },
+      { id: 8, src: musicPhoto2, caption: 'Snowman Buddy', objectPosition: '50% 42%' },
+      { id: 9, src: bdayBalloonsImg, caption: 'Golden Glow', objectPosition: '50% 50%' },
+      { id: 10, src: musicPhoto3, caption: 'Festive Night', objectPosition: '44% 35%' },
+      { id: 11, src: bdayGiftImg, caption: 'Candlelight', objectPosition: '50% 50%' },
+      { id: 12, src: bdayCakeImg, caption: 'Happy Music Day', objectPosition: '50% 50%' },
     ],
   },
 
