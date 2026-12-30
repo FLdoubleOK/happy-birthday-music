@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Global Reset & Design Tokens — Happy Birthday to Music
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Soft Minimal Pink & Vanilla Cream Birthday Palette */
+  --bg-grad-1: #fff7fa;
+  --bg-grad-2: #ffe6f0;
+  --bg-grad-3: #ffd6e6;
+  --bg-orb-1: rgba(255, 168, 204, 0.48);
+  --bg-orb-2: rgba(255, 223, 198, 0.52);
+  --bg-orb-3: rgba(255, 204, 224, 0.56);
+
+  /* Typography */
+  --font-sans: 'Prompt', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-latin: 'Inter', 'Prompt', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-luxury: 'Cormorant Garamond', Georgia, serif;
+
+  /* Ink */
+  --ink-primary: #4a2635;
+  --ink-secondary: #7b4e60;
+  --ink-muted: #a6788a;
+  --ink-accent: #e05788;
+  --ink-accent-strong: #c83d71;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-bg-strong: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.88);
+  --glass-border-subtle: rgba(235, 168, 195, 0.44);
+  --glass-shadow:
+    0 24px 60px -18px rgba(196, 87, 131, 0.22),
+    0 8px 20px -8px rgba(196, 87, 131, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+
+  /* Buttons */
+  --btn-bg: linear-gradient(135deg, #f472a1 0%, #e05286 100%);
+  --btn-bg-hover: linear-gradient(135deg, #f05f95 0%, #cf3f76 100%);
+  --btn-ink: #ffffff;
+  --btn-shadow: 0 12px 26px -8px rgba(224, 82, 134, 0.48);
+
+  /* Radii & Motion */
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --slide-transition-ms: 780ms;
+  --ease-romantic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvh;
+  inline-size: 100%;
+  font-family: var(--font-sans);
+  color: var(--ink-primary);
+  background-color: var(--bg-grad-1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+img,
+svg,
+canvas,
+video {
+  display: block;
+  max-inline-size: 100%;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink-accent);
+  outline-offset: 3px;
+}
